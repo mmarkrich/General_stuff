@@ -1,0 +1,27 @@
+# Python
+backend/.venv/
+__pycache__/
+*.pyc
+backend/data/
+backend/.env
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/test-results/
+
+# TypeScript build artifacts (emitted by `tsc -b`)
+*.tsbuildinfo
+frontend/vite.config.js
+frontend/vite.config.d.ts
+
+# Playwright
+frontend/playwright-report/
+frontend/.playwright/
+
+# Screenshots from smoke test (regenerated on demand)
+screenshots/
+
+# OS / editor
+.DS_Store
+*.log
